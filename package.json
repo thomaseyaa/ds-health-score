@@ -1,0 +1,35 @@
+{
+  "name": "ds-health-score",
+  "version": "0.1.0",
+  "description": "Lighthouse for design systems — audit your DS health with a score out of 100",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "ds-health-score": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "keywords": [
+    "design-system",
+    "health",
+    "audit",
+    "lighthouse",
+    "design-tokens",
+    "lint"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^13.0.0",
+    "glob": "^11.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  }
+}
